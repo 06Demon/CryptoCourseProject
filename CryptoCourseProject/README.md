@@ -10,7 +10,7 @@ dotnet build Coursework.slnx
 dotnet run --project Server
 ```
 
-Запуск клиента из папки `CP`
+Запуск клиента
 ```powershell
 dotnet run --project Client
 ```
